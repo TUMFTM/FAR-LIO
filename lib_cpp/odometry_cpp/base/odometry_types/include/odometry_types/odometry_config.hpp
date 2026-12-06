@@ -222,6 +222,64 @@ struct CUDA_GICP_EXT {
 };
 
 /**
+ * @brief Configuration for the TAM-GICP algorithm on the CPU turbo backend with external initial guess
+ */
+struct TURBO_GICP_EXT {
+  static constexpr bool SPHERICAL = false;
+  static constexpr bool INTENSITY = false;
+  static constexpr bool NORMALS = true;
+  static constexpr bool COV = true;
+  static constexpr bool SEG = false;
+  static constexpr bool VEL = false;
+  static constexpr bool RCS = false;
+  static constexpr bool SNR = false;
+  static constexpr bool CONFIDENCE = false;
+  static constexpr bool VEL_INTERVAL = false;
+  static constexpr bool SENSOR_ID = false;
+  static constexpr int16_t MAX_POINTS_PER_VOXEL = 40;
+  static constexpr int16_t NUM_NEIGHBORS = 10;
+  static constexpr CovarianceType COVARIANCE = CovarianceType::CONSTANT;
+  static constexpr DiagnosticType DIAGNOSTIC = DiagnosticType::BASE;
+  static constexpr DistortionType DISTORTION = DistortionType::POLYNOM;
+  static constexpr RobustKernelType KERNEL = RobustKernelType::CAUCHY;
+  static constexpr MapType MAP = MapType::TURBO_VOXELHASHMAP;
+  static constexpr ModelType MODEL = ModelType::EXTERNALGUESS;
+  static constexpr PreprocessingType PREPROCESSING = PreprocessingType::LIDAR;
+  static constexpr RegistrationType REGISTRATION = RegistrationType::TURBO_GICP;
+  static constexpr ThresholdType THRESHOLD = ThresholdType::ADAPTIVETHRESHOLD;
+  static constexpr VelocityType VELOCITY = VelocityType::DERIVATIVE;
+};
+
+/**
+ * @brief Configuration for the TAM-ICP algorithm on the CPU turbo backend with external initial guess
+ */
+struct TURBO_ICP_EXT {
+  static constexpr bool SPHERICAL = false;
+  static constexpr bool INTENSITY = false;
+  static constexpr bool NORMALS = false;
+  static constexpr bool COV = false;
+  static constexpr bool SEG = false;
+  static constexpr bool VEL = false;
+  static constexpr bool RCS = false;
+  static constexpr bool SNR = false;
+  static constexpr bool CONFIDENCE = false;
+  static constexpr bool VEL_INTERVAL = false;
+  static constexpr bool SENSOR_ID = false;
+  static constexpr int16_t MAX_POINTS_PER_VOXEL = 20;
+  static constexpr int16_t NUM_NEIGHBORS = 5;
+  static constexpr CovarianceType COVARIANCE = CovarianceType::CONSTANT;
+  static constexpr DiagnosticType DIAGNOSTIC = DiagnosticType::BASE;
+  static constexpr DistortionType DISTORTION = DistortionType::POLYNOM;
+  static constexpr RobustKernelType KERNEL = RobustKernelType::GEMANMCCLURE;
+  static constexpr MapType MAP = MapType::TURBO_VOXELHASHMAP;
+  static constexpr ModelType MODEL = ModelType::EXTERNALGUESS;
+  static constexpr PreprocessingType PREPROCESSING = PreprocessingType::LIDAR;
+  static constexpr RegistrationType REGISTRATION = RegistrationType::TURBO_ICP;
+  static constexpr ThresholdType THRESHOLD = ThresholdType::ADAPTIVETHRESHOLD;
+  static constexpr VelocityType VELOCITY = VelocityType::DERIVATIVE;
+};
+
+/**
  * @brief Configuration for an XYZ point type (i.e. from the offline map)
  */
 struct Point_XYZ {
@@ -274,8 +332,8 @@ concept HASSEG = TConfig::SEG;
  * @brief Define concept for frame map instance
  */
 template <typename TConfig>
-concept FRAMEMAP =
-  TConfig::REGISTRATION == RegistrationType::GICP || TConfig::REGISTRATION == RegistrationType::CUDA_GICP;
+concept FRAMEMAP = TConfig::REGISTRATION == RegistrationType::GICP ||
+  TConfig::REGISTRATION == RegistrationType::CUDA_GICP || TConfig::REGISTRATION == RegistrationType::TURBO_GICP;
 /**
  * @brief Define concept for radar configurations with radar-specific attributes
  */

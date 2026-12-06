@@ -31,6 +31,8 @@ template <typename TConfig, typename CONFIG, typename DEBUG>
 class OdometryBase
 {
 public:
+  virtual ~OdometryBase() = default;
+
   // In the final class, create the following, static constructors
   // static std::unique_ptr<BaseClass<TEMPLATE_PARAM>> from_config(
   //   tam::pmg::ParamReferenceManager * pmg, tam::tsl::ReferenceLogger * logger)

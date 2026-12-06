@@ -43,6 +43,9 @@
 
 #include "map_handler/map_handler_base.hpp"
 #include "map_handler/voxel_hash_map.hpp"
+#ifdef FAR_LIO_TURBO
+#include "map_handler/turbo_voxel_hash_map.hpp"
+#endif
 #include "odometry_base/odometry_base.hpp"
 #include "registration_handler/factor_base.hpp"
 #include "registration_handler/registration_utils.hpp"
@@ -110,6 +113,7 @@ public:
     // concurrency from TBB across the entire class
     static const auto tbb_control_settings =
       tbb::global_control(tbb::global_control::max_allowed_parallelism, static_cast<size_t>(num_threads));
+    this->init_workers(num_threads);
   }
 
   /**
@@ -129,6 +133,9 @@ public:
     INIT_MODULE(MAP, MapType::VOXELHASHMAP, frame_map_, VoxelHashMap, map_config, map_debug);
 #ifdef __CUDACC__
     INIT_MODULE(MAP, MapType::CUDA_VOXELHASHMAP, frame_map_, cuda::VoxelHashMap, map_config, map_debug);
+#endif
+#ifdef FAR_LIO_TURBO
+    INIT_MODULE(MAP, MapType::TURBO_VOXELHASHMAP, frame_map_, TurboVoxelHashMap, map_config, map_debug);
 #endif
     this->frame_map_->init(false);
   }
@@ -164,6 +171,12 @@ public:
 #endif
 
 protected:
+  /**
+   * @brief Create backend worker threads (no-op unless overridden)
+   * @param [in] num_threads         Number of threads including the caller
+   */
+  virtual void init_workers([[maybe_unused]] const std::size_t num_threads) {}
+
   // Inherit constructor from OdometryBase for param manager and logger
   RegistrationHandler(tam::pmg::ParamReferenceManager* pmg, tam::tsl::ReferenceLogger* logger)
       : OdometryBase<TConfig, types::RegistrationConfig, types::RegistrationDebug>(pmg, logger)

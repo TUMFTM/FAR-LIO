@@ -20,7 +20,14 @@
 #include <variant>
 
 namespace tam::core::state::types {
-enum class RegistrationType : std::uint8_t { ICP = 0, CUDA_ICP = 1, GICP = 2, CUDA_GICP = 3 };
+enum class RegistrationType : std::uint8_t {
+  ICP = 0,
+  CUDA_ICP = 1,
+  GICP = 2,
+  CUDA_GICP = 3,
+  TURBO_ICP = 4,
+  TURBO_GICP = 5
+};
 /**
  * @brief Status of the solver after registration
  */

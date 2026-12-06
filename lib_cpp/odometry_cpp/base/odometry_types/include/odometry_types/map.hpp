@@ -23,7 +23,7 @@
 #include "odometry_types/point_types.hpp"
 
 namespace tam::core::state::types {
-enum class MapType : std::uint8_t { VOXELHASHMAP = 0, CUDA_VOXELHASHMAP = 1 };
+enum class MapType : std::uint8_t { VOXELHASHMAP = 0, CUDA_VOXELHASHMAP = 1, TURBO_VOXELHASHMAP = 2 };
 /**
  * @brief Covariance regularization type
  */

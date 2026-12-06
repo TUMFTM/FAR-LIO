@@ -28,6 +28,10 @@
 #include "threshold_handler/adaptive_threshold.hpp"
 #include "threshold_handler/fixed_threshold.hpp"
 #include "velocity_handler/derivative.hpp"
+#ifdef FAR_LIO_TURBO
+#include "map_handler/turbo_voxel_hash_map.hpp"
+#include "registration_handler/turbo_gicp.hpp"
+#endif
 
 #ifdef __CUDACC__
 #include "distortion_handler/polynom_undistortion.cuh"
@@ -529,6 +533,11 @@ OdometryPipeline<TConfig>::OdometryPipeline(tam::pmg::ParamReferenceManager* pmg
     INIT_MODULE(THRESHOLD, ThresholdType::ADAPTIVETHRESHOLD, threshold_, AdaptiveThreshold, pmg, logger);  // NOLINT
     // VelocityHandler
     INIT_MODULE(VELOCITY, VelocityType::DERIVATIVE, velocity_, Derivative, pmg, logger);
+#ifdef FAR_LIO_TURBO
+    INIT_MODULE(MAP, MapType::TURBO_VOXELHASHMAP, map_, TurboVoxelHashMap, pmg, logger);
+    INIT_MODULE(REGISTRATION, RegistrationType::TURBO_ICP, registration_, TurboICP, pmg, logger);
+    INIT_MODULE(REGISTRATION, RegistrationType::TURBO_GICP, registration_, TurboGICP, pmg, logger);
+#endif
     // CUDA modules
 #ifdef __CUDACC__
     INIT_MODULE(DISTORTION, DistortionType::CUDA_POLYNOM, distortion_, cuda::PolynomUndistortion, pmg, logger);  // NOLINT
@@ -577,6 +586,11 @@ OdometryPipeline<TConfig>::OdometryPipeline(const types::PipelineConfig& config,
     INIT_MODULE(THRESHOLD, ThresholdType::ADAPTIVETHRESHOLD, threshold_, AdaptiveThreshold, types::ThresholdConfig{}, types::ThresholdDebug{});  // NOLINT
     // VelocityHandler
     INIT_MODULE(VELOCITY, VelocityType::DERIVATIVE, velocity_, Derivative, types::VelocityConfig{}, types::VelocityDebug{});  // NOLINT
+#ifdef FAR_LIO_TURBO
+    INIT_MODULE(MAP, MapType::TURBO_VOXELHASHMAP, map_, TurboVoxelHashMap, types::MapConfig{}, types::MapDebug{});  // NOLINT
+    INIT_MODULE(REGISTRATION, RegistrationType::TURBO_ICP, registration_, TurboICP, types::RegistrationConfig{}, types::RegistrationDebug{});  // NOLINT
+    INIT_MODULE(REGISTRATION, RegistrationType::TURBO_GICP, registration_, TurboGICP, types::RegistrationConfig{}, types::RegistrationDebug{});  // NOLINT
+#endif
 #ifdef __CUDACC__
     INIT_MODULE(DISTORTION, DistortionType::CUDA_POLYNOM, distortion_, cuda::PolynomUndistortion, types::DistortionConfig{}, types::DistortionDebug{});  // NOLINT
     INIT_MODULE(MAP, MapType::CUDA_VOXELHASHMAP, map_, cuda::VoxelHashMap, types::MapConfig{}, types::MapDebug{});  // NOLINT

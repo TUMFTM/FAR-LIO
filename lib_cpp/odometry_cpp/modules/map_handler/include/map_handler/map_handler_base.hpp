@@ -238,6 +238,7 @@ public:
     // Allocate memory for CUDA vectors
     this->allocate_memory(update_map, 50000);
 #endif
+    this->init_workers(num_threads);
   }
 
 protected:
@@ -295,6 +296,12 @@ protected:
    * @param [in] size                Size to allocate
    */
   virtual void allocate_memory([[maybe_unused]] const bool update_map, [[maybe_unused]] const size_t size) = 0;
+
+  /**
+   * @brief Create backend worker threads (no-op unless overridden)
+   * @param [in] num_threads         Number of threads including the caller
+   */
+  virtual void init_workers([[maybe_unused]] const std::size_t num_threads) {}
 
 protected:
 /**

@@ -23,6 +23,7 @@ endif()
 # Options
 # ==============================================================================
 option(BUILD_CUDA "Build CUDA code" OFF)
+option(BUILD_TURBO "Build the tum_turbo CPU map/registration modules (TURBO_VOXELHASHMAP, TURBO_GICP, TURBO_ICP)" OFF)
 option(VISUALIZATION "Build visualization library using rerun" OFF)
 option(BUILD_ODOMETRY_EXAMPLES "Build example executables" ON)
 # NOTE: named with ODOMETRY prefix to avoid clashing with the BUILD_EXAMPLES option of
@@ -158,6 +159,16 @@ add_subdirectory(modules/threshold_handler)
 add_subdirectory(modules/registration_handler)
 # Velocity handler library
 add_subdirectory(modules/velocity_handler)
+# Turbo CPU modules (header-only, compiled into map_handler/registration_handler consumers)
+if (BUILD_TURBO)
+  if (BUILD_CUDA)
+    message(FATAL_ERROR "BUILD_TURBO and BUILD_CUDA are mutually exclusive")
+  endif()
+  add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/../../third_party/tum_turbo/tum_turbo_base
+    ${CMAKE_BINARY_DIR}/tum_turbo_base EXCLUDE_FROM_ALL)
+  target_link_libraries(map_handler INTERFACE tum_turbo_base::simd)
+  target_compile_definitions(map_handler INTERFACE FAR_LIO_TURBO=1)
+endif()
 # Voxel tools library
 add_subdirectory(modules/voxel_tools)
 # Pipeline library

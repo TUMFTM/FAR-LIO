@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>tum_turbo_base</name>
+  <version>0.1.0</version>
+  <description>Allocation and point-cloud primitives for TUM Turbo filters.</description>
+  <maintainer email="niklas.krauss@tum.de">Niklas Krauss</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
