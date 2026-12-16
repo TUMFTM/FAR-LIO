@@ -1,5 +1,5 @@
 <map id="tam::core::state::types::NodeDebug" name="tam::core::state::types::NodeDebug">
-<area shape="rect" id="Node000001" title="Debug signals for the node." alt="" coords="6,5,175,45"/>
-<area shape="rect" id="Node000002" href="$structtam_1_1core_1_1state_1_1types_1_1OdometryNodeDebug.html" title="Debug signals for the odometry node." alt="" coords="5,93,176,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,59,93,93,88,93,88,59"/>
+<area shape="rect" id="Node000001" title="Debug signals for the node." alt="" coords="6,5,175,50"/>
+<area shape="rect" id="Node000002" href="$structtam_1_1core_1_1state_1_1types_1_1OdometryNodeDebug.html" title="Debug signals for the odometry node." alt="" coords="5,98,176,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,64,93,99,88,97,89,68"/>
 </map>

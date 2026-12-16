@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://tumftm.github.io/FAR-LIO/index.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/installation.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/usage.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/configuration.html</loc>
+        <loc>https://tumftm.github.io/FAR-LIO/acknowledgement.html</loc>
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/analysis.html</loc>
@@ -19,22 +10,16 @@
         <loc>https://tumftm.github.io/FAR-LIO/applications.html</loc>
       </url>
       <url>
-        <loc>https://tumftm.github.io/FAR-LIO/acknowledgement.html</loc>
+        <loc>https://tumftm.github.io/FAR-LIO/configuration.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/index.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/installation.html</loc>
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_base.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_types.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_utils.html</loc>
-      </url>
-      <url>
-        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_cuda_utils.html</loc>
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/covariance_handler.html</loc>
@@ -50,6 +35,21 @@
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/model_handler.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_base.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_cuda_utils.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_pipeline.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_types.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_utils.html</loc>
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/preprocessing_handler.html</loc>
@@ -70,9 +70,6 @@
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/voxel_tools.html</loc>
       </url>
       <url>
-        <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/odometry_cpp/odometry_pipeline.html</loc>
-      </url>
-      <url>
         <loc>https://tumftm.github.io/FAR-LIO/lib_cpp/state_estimation_cpp.html</loc>
       </url>
       <url>
@@ -89,5 +86,8 @@
       </url>
       <url>
         <loc>https://tumftm.github.io/FAR-LIO/ros_packages/tam_state_estimation_node.html</loc>
+      </url>
+      <url>
+        <loc>https://tumftm.github.io/FAR-LIO/usage.html</loc>
       </url>
 </urlset>

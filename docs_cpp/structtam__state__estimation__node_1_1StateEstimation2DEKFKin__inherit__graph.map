@@ -1,7 +1,7 @@
 <map id="tam_state_estimation_node::StateEstimation2DEKFKin" name="tam_state_estimation_node::StateEstimation2DEKFKin">
-<area shape="rect" id="Node000001" title=" " alt="" coords="411,20,648,60"/>
-<area shape="rect" id="Node000002" href="$classstateEstimationNode.html" title=" " alt="" coords="156,5,363,75"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="377,37,411,37,411,43,377,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,27,108,53"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,37,156,37,156,43,122,43"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="409,22,645,67"/>
+<area shape="rect" id="Node000002" href="$classstateEstimationNode.html" title=" " alt="" coords="156,5,361,84"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="377,42,411,45,406,45,377,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,31,108,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="123,42,158,44,152,45,123,47"/>
 </map>

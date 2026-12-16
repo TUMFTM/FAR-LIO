@@ -1,3 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="5,5,311,60"/>
+<area shape="rect" id="Node000000" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="5,32,256,93"/>
+<area shape="rect" id="Node000001" href="$classtam_1_1core_1_1state_1_1RegistrationHandler.html" title=" " alt="" coords="304,40,515,85"/>
+<area shape="poly" id="edge49_Node000000_Node000001" title=" " alt="" coords="271,60,306,62,301,63,272,65"/>
+<area shape="rect" id="Node000002" href="$classtam_1_1core_1_1state_1_1GICP.html" title=" " alt="" coords="563,5,726,50"/>
+<area shape="poly" id="edge50_Node000001_Node000002" title=" " alt="" coords="530,42,560,40,565,39,531,47"/>
+<area shape="rect" id="Node000003" href="$classtam_1_1core_1_1state_1_1ICP.html" title=" " alt="" coords="568,75,721,119"/>
+<area shape="poly" id="edge51_Node000001_Node000003" title=" " alt="" coords="530,77,570,86,565,86,530,83"/>
 </map>

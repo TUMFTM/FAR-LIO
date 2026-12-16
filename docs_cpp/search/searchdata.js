@@ -4,8 +4,8 @@ var indexSectionsWithContent =
   1: "acdefghiklmnoprstv",
   2: "acdefgikmnoprstuv",
   3: "dfhkmnopqrstx",
-  4: "fl",
-  5: "t"
+  4: "acdeiorsuvwx",
+  5: "fhv"
 };
 
 var indexSectionNames =

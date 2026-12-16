@@ -1,5 +1,5 @@
 <map id="ICPParameterizedTest" name="ICPParameterizedTest">
-<area shape="rect" id="Node000001" title="Parameterized test class for ICP registration." alt="" coords="10,93,173,119"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,177,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,59,94,93,89,93,89,59"/>
+<area shape="rect" id="Node000001" title="Parameterized test class for ICP registration." alt="" coords="10,98,172,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,177,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,64,93,98,89,96,89,68"/>
 </map>

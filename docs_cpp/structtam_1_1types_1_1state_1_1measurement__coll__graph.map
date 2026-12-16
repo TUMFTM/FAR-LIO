@@ -1,9 +1,9 @@
 <map id="tam::types::state::measurement" name="tam::types::state::measurement">
-<area shape="rect" id="Node000001" title="struct buffering the received odomety input and corresponding timestamp and config" alt="" coords="93,240,234,280"/>
-<area shape="rect" id="Node000002" href="$structtam_1_1types_1_1state_1_1config_1_1measurement.html" title="Struct containing the measurement configuration of the state estimation." alt="" coords="83,137,243,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,191,166,240,161,240,161,191"/>
-<area shape="rect" id="Node000003" href="$structtam_1_1types_1_1state_1_1config_1_1subscription.html" title="Struct containing configuration of a subscription." alt="" coords="5,5,153,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,59,85,86,96,112,108,125,122,135,119,139,104,129,92,115,80,88,76,59"/>
-<area shape="rect" id="Node000004" href="$structtam_1_1types_1_1state_1_1config_1_1fusion.html" title="Struct containing the fusion parameters." alt="" coords="178,5,319,45"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="245,60,236,88,221,115,197,139,193,135,217,112,231,85,240,58"/>
+<area shape="rect" id="Node000001" title="struct buffering the received odomety input and corresponding timestamp and config" alt="" coords="93,285,233,330"/>
+<area shape="rect" id="Node000002" href="$structtam_1_1types_1_1state_1_1config_1_1measurement.html" title="Struct containing the measurement configuration of the state estimation." alt="" coords="83,168,243,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,226,165,286,161,284,161,230"/>
+<area shape="rect" id="Node000003" href="$structtam_1_1types_1_1state_1_1config_1_1subscription.html" title="Struct containing configuration of a subscription." alt="" coords="5,5,153,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="74,63,78,105,83,124,91,142,115,166,110,168,86,145,78,126,73,105,73,69"/>
+<area shape="rect" id="Node000004" href="$structtam_1_1types_1_1state_1_1config_1_1fusion.html" title="Struct containing the fusion parameters." alt="" coords="177,5,317,50"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="245,63,237,106,220,145,198,169,194,165,215,142,232,104,242,68"/>
 </map>

@@ -1,12 +1,20 @@
 <map id="tam_odometry::ICP_EXT" name="tam_odometry::ICP_EXT">
-<area shape="rect" id="Node000001" title=" " alt="" coords="58,313,237,339"/>
-<area shape="rect" id="Node000002" href="$classtam_1_1core_1_1state_1_1OdometryNode.html" title=" " alt="" coords="48,211,247,265"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,279,144,313,138,313,136,279"/>
-<area shape="poly" id="edge5_Node000001_Node000002" title=" " alt="" coords="159,279,156,313,151,313,154,279"/>
-<area shape="rect" id="Node000003" href="$classtam_1_1core_1_1state_1_1NodeBase.html" title=" " alt="" coords="48,108,247,163"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="150,176,150,211,145,211,145,176"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,20,108,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="78,54,125,106,122,110,74,57"/>
-<area shape="rect" id="Node000005" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="132,5,344,60"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="207,72,173,110,169,106,203,69"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1333,48,1511,76"/>
+<area shape="rect" id="Node000002" href="$classtam_1_1core_1_1state_1_1OdometryNode.html" title=" " alt="" coords="1087,31,1284,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1300,68,1336,70,1330,71,1300,73"/>
+<area shape="poly" id="edge9_Node000001_Node000002" title=" " alt="" coords="1300,50,1336,53,1330,53,1300,56"/>
+<area shape="rect" id="Node000003" href="$classtam_1_1core_1_1state_1_1NodeBase.html" title=" " alt="" coords="759,22,1037,101"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1053,59,1089,62,1083,62,1053,64"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="552,5,654,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="670,26,761,42,756,42,670,31"/>
+<area shape="rect" id="Node000005" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="496,57,710,152"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="725,84,756,82,761,82,725,90"/>
+<area shape="rect" id="Node000006" href="$structtam_1_1core_1_1state_1_1types_1_1OdometryNodeConfig.html" title="Configuration for the odometry node." alt="" coords="224,48,393,92"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="408,79,499,92,493,92,408,84"/>
+<area shape="rect" id="Node000007" href="$structtam_1_1core_1_1state_1_1types_1_1NodeConfig.html" title="Configuration for the node." alt="" coords="5,48,174,92"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="188,67,226,69,221,71,189,72"/>
+<area shape="rect" id="Node000008" href="$structtam_1_1core_1_1state_1_1types_1_1OdometryNodeDebug.html" title="Debug signals for the odometry node." alt="" coords="223,117,393,162"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="408,125,493,117,498,117,409,130"/>
+<area shape="rect" id="Node000009" href="$structtam_1_1core_1_1state_1_1types_1_1NodeDebug.html" title="Debug signals for the node." alt="" coords="5,117,174,162"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="189,137,225,139,220,139,189,142"/>
 </map>

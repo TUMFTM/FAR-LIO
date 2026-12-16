@@ -1,11 +1,11 @@
 <map id="tam::core::state::VoxelHashMap&lt; TConfig &gt;" name="tam::core::state::VoxelHashMap&lt; TConfig &gt;">
-<area shape="rect" id="Node000001" title=" " alt="" coords="85,301,287,341"/>
-<area shape="rect" id="Node000002" href="$classtam_1_1core_1_1state_1_1MapHandler.html" title="Base class for map handling." alt="" coords="80,212,292,252"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,266,189,301,183,301,183,266"/>
-<area shape="rect" id="Node000003" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="65,108,307,163"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="189,177,189,211,183,211,183,177"/>
-<area shape="rect" id="Node000004" href="$structtam_1_1core_1_1state_1_1types_1_1MapConfig.html" title="Configuration for the map." alt="" coords="5,5,175,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="118,54,165,106,161,110,114,57"/>
-<area shape="rect" id="Node000005" href="$structtam_1_1core_1_1state_1_1types_1_1MapDebug.html" title="Debug signals for the map." alt="" coords="199,5,368,45"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="259,57,212,110,208,106,255,54"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="85,328,286,373"/>
+<area shape="rect" id="Node000002" href="$classtam_1_1core_1_1state_1_1MapHandler.html" title="Base class for map handling." alt="" coords="80,234,291,279"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,292,188,329,183,326,184,296"/>
+<area shape="rect" id="Node000003" href="$classtam_1_1core_1_1state_1_1OdometryBase.html" title=" " alt="" coords="65,123,306,185"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="187,198,188,235,183,233,184,203"/>
+<area shape="rect" id="Node000004" href="$structtam_1_1core_1_1state_1_1types_1_1MapConfig.html" title="Configuration for the map." alt="" coords="5,5,174,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="115,59,165,122,160,123,115,65"/>
+<area shape="rect" id="Node000005" href="$structtam_1_1core_1_1state_1_1types_1_1MapDebug.html" title="Debug signals for the map." alt="" coords="197,5,366,50"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="257,60,211,124,207,121,254,64"/>
 </map>
