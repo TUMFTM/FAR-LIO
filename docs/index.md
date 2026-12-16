@@ -55,15 +55,16 @@ with high-frequency IMU data. Green modules are GPU-accelerated (CUDA); blue mod
 If you use FAR-LIO in your research, please cite our paper:
 
 ```bibtex
-@misc{2026far-lio,
-      title={FAR-LIO: Enabling High-Speed Autonomy through Fast, Accurate, and Robust LiDAR-Inertial Odometry}, 
-      author={Maximilian Leitenstern and Marcel Weinmann and Patrick Haft and Tobias Lasser and Dominik Kulmer and Markus Lienkamp},
-      year={2026},
-      eprint={2606.26010},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2606.26010},
-}
+@INPROCEEDINGS{leitenstern2026FARLIO,
+  author={Leitenstern, Maximilian and Weinmann, Marcel and Haft, Patrick and Lasser, Tobias and Kulmer, Dominik and Lienkamp, Markus},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, 
+  title={FAR-LIO: Enabling High-Speed Autonomy through Fast, Accurate, and Robust LiDAR-Inertial Odometry}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={13809-13816},
+  keywords={Laser radar;Odometry;Printing;Timing;Equations;Sequences;Sequential analysis;Algorithms;Conferences;Iterative closest point algorithm},
+  doi={10.1109/IROS61738.2026.11777136}}
 ```
 
 ### Core Developers

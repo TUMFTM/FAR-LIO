@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+preferred-citation:
+  title: "FAR-LIO: Enabling High-Speed Autonomy through Fast, Accurate, and Robust LiDAR-Inertial Odometry"
+  doi: "10.1109/IROS61738.2026.11777136"
+  year: 2026
+  type: conference-paper
+  collection-title: "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  start: 13809
+  end: 13816
+  url: https://doi.org/10.1109/IROS61738.2026.11777136
+  repository-code: https://github.com/TUMFTM/FAR-LIO
+  authors:
+    - family-names: Leitenstern
+      given-names: Maximilian
+    - family-names: Weinmann
+      given-names: Marcel
+    - family-names: Haft
+      given-names: Patrick
+    - family-names: Lasser
+      given-names: Tobias
+    - family-names: Kulmer
+      given-names: Dominik
+    - family-names: Lienkamp
+      given-names: Markus
