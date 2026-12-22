@@ -1,0 +1,34 @@
+# Optional headless KITTI demo and evaluation, a thin layer on the image of docker/Dockerfile.
+#
+# 1. FAR-LIO image, from the unmodified docker/Dockerfile. CUDA_ARCHITECTURES must match the GPU:
+#    86 = RTX 30xx, 89 = RTX 40xx, 120 = RTX 50xx (the published ghcr.io image holds 89 and 120 only, so an RTX 30xx needs this build):
+#      git submodule update --init --recursive
+#      docker build -f docker/Dockerfile --build-arg CUDA_ARCHITECTURES=86 -t far-lio:upstream .
+# 2. Demo image:
+#      docker build -f docker/Dockerfile.demo --build-arg BASE_IMAGE=far-lio:upstream \
+#        -t far-lio:demo docker/demo
+# 3. Sample data (KITTI odometry 04 as a ROS 2 bag, 412 MB, released by the authors):
+#      curl -fLO https://github.com/TUMFTM/FAR-LIO/releases/download/test-data-kitti-seq04/test-data-kitti-seq04.zip
+#      unzip test-data-kitti-seq04.zip -d <data>
+# 4. Run (needs an NVIDIA GPU; ends by itself after about 40 s per run). It prints APE and RPE next to Table II, then
+#    "[demo] RESULT: PASS|FAIL" for our own criterion; we got FAIL because of the RPE, see docker/REPLICATION_LOG.md:
+#      docker run --rm --shm-size=512m --gpus all -e NVIDIA_DRIVER_CAPABILITIES=all \
+#        -v <data>:/data:ro far-lio:demo
+#    Options: -e RUNS=3, -e RATE=1.0, -e SEQ=04|05|07|00, -v <dir>:/out -e OUT_DIR=/out (keep the results).
+#    Other KITTI sequences: see docker/demo/kitti_to_bag.py.
+ARG BASE_IMAGE=far-lio:upstream
+FROM ${BASE_IMAGE}
+
+RUN apt-get update && apt-get install -y --no-install-recommends python3-pip ros-jazzy-rmw-fastrtps-cpp \
+    && rm -rf /var/lib/apt/lists/* \
+    && pip3 install --no-cache-dir --break-system-packages \
+         "numpy==1.26.4" "scipy==1.14.1" "matplotlib==3.9.2" "evo==1.31.1"
+
+COPY fastdds_shm.xml run_demo.sh evaluate.py kitti_to_bag.py /opt/demo/
+
+# docker-compose.yml uses CycloneDDS on the host network. This demo uses shared memory inside the container, see the XML file.
+ENV RMW_IMPLEMENTATION=rmw_fastrtps_cpp FASTRTPS_DEFAULT_PROFILES_FILE=/opt/demo/fastdds_shm.xml MPLBACKEND=Agg
+
+RUN useradd --create-home demo
+USER demo
+CMD ["bash", "/opt/demo/run_demo.sh"]
